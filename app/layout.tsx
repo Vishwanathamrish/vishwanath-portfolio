@@ -9,11 +9,11 @@ const siteUrl = "https://vishwanath-portfolio-flax.vercel.app";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Vishwanath Rajendran | AI Engineer in Dubai, UAE",
+    default: "Vishwanath Rajendran | AI Engineer & IT Support Engineer in Al Ain, UAE",
     template: "%s | Vishwanath Rajendran"
   },
   description:
-    "AI Engineer based in Dubai building Generative AI, RAG, and Agentic AI applications with Python, FastAPI, LLMs, and modern web technologies.",
+    "AI Engineer & IT Support Engineer based in Al Ain building Generative AI, RAG, and Agentic AI applications with Python, FastAPI, LLMs, and modern web technologies.",
   keywords: [
     "AI Engineer UAE",
     "AI Engineer Dubai",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_AE",
     url: siteUrl,
-    title: "Vishwanath Rajendran | AI Engineer in Dubai, UAE",
+    title: "Vishwanath Rajendran | AI Engineer & IT Support Engineer in Al Ain, UAE",
     description: "AI Engineer in Dubai building Generative AI, RAG, and Agentic AI applications with Python, FastAPI, and LLMs.",
     siteName: "Vishwanath Rajendran",
     images: [
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vishwanath Rajendran | AI Engineer in Dubai, UAE",
+    title: "Vishwanath Rajendran | AI Engineer & IT Support Engineer in Al Ain, UAE",
     description: "AI Engineer in Dubai building Generative AI, RAG, and Agentic AI applications with Python, FastAPI, and LLMs.",
     creator: "@Vishwa84829045",
     images: ["/assets/Viswa_linkedin1.png"]
