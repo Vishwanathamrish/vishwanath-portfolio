@@ -856,3 +856,15 @@ a.bg-primary:hover, button.bg-primary:hover { filter: brightness(1.07); }
   filter: brightness(1.12) contrast(1.03) drop-shadow(0 0 14px rgba(34, 211, 238, 0.55)) drop-shadow(0 14px 24px rgba(34, 211, 238, 0.35));
 }
 
+
+
+/* Mobile: the fixed chat shell spans the full width, so let taps pass
+   through its empty area to project links underneath. Only the robot
+   launcher and the open chat panel should receive taps. */
+.recruiter-chat-shell {
+  pointer-events: none;
+}
+.recruiter-chat-shell .recruiter-chat-launcher,
+.recruiter-chat-shell .recruiter-chat-panel {
+  pointer-events: auto;
+}
