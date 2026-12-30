@@ -6,7 +6,7 @@ export const profile = {
   email: "vishwanathamrish@gmail.com", whatsapp: "https://wa.me/971508399243",
   github: "https://github.com/Vishwanathamrish", linkedin: "https://www.linkedin.com/in/vishwanath-rajendran/",
   twitter: "https://x.com/Vishwa84829045", resume: "/assets/VISHWANATH_UAE_Resume_2026.pdf",
-  avatar: "/assets/Dubai%20Office%20Look(5).png"
+  avatar: "/assets/vishwanath-hero-al-ain.webp"
 };
 
 export const navItems = [
