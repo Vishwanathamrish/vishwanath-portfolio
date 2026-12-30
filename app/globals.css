@@ -868,3 +868,9 @@ a.bg-primary:hover, button.bg-primary:hover { filter: brightness(1.07); }
 .recruiter-chat-shell .recruiter-chat-panel {
   pointer-events: auto;
 }
+
+
+/* Keep footer links clear of the fixed robot launcher at page end. */
+footer.border-t {
+  padding-bottom: 9rem;
+}
