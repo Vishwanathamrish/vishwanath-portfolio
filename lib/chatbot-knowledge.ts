@@ -275,8 +275,8 @@ export function getLocalPortfolioAnswer(message: string): ChatAnswer {
   if (/award|recognition|excellence star/.test(query)) {
     return { answer: "Vishwanath received the AI Excellence Star Award from DigiDARA Technologies in March 2026, for sincere dedication and consistent excellence in AI project contributions.", actions: [{ label: "View recognition", href: "#recognition-title" }], source: "local" };
   }
-  if (/education|degree|university|college|study/.test(query)) {
-    return { answer: `Vishwanath completed an ${education[0].degree} at ${education[0].institution} in ${education[0].year}, after completing a ${education[1].degree} at ${education[1].institution} in ${education[1].year}.`, source: "local" };
+  if (/education|degree|university|college|study|attested|attestation|equivalency|master/.test(query)) {
+    return { answer: `Vishwanath completed an ${education[0].degree} at ${education[0].institution} in ${education[0].year} — degree attested for UAE use, with equivalency certificate — after completing a ${education[1].degree} at ${education[1].institution} in ${education[1].year}.`, source: "local" };
   }
   if (/agent|agentic/.test(query)) {
     return { answer: "Vishwanath focuses on practical AI agents that retrieve information, call tools and APIs, and coordinate multi-step workflows with appropriate human control. Career Mate is a featured Agentic AI project connecting job discovery, conversational guidance, placement workflows, and institution analytics.", actions: projectActions("Career Mate"), source: "local" };

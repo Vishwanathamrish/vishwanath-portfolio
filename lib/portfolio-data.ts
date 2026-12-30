@@ -57,8 +57,8 @@ export const skillGroups = [
 export const primarySkills = new Set(["Hardware & Software Support", "Windows", "LAN", "Wi-Fi", "LLMs", "RAG", "AI Agents", "Python", "FastAPI", "Qdrant", "React", "Next.js", "Docker"]);
 
 export const education = [
-  { degree: "M.Sc. Data Science & Business Analytics", institution: "Vels Institute of Science, Technology & Advanced Studies, Chennai", year: "2024" },
-  { degree: "B.Sc. Mathematics", institution: "Sri Krishna Arts & Science College, Coimbatore", year: "2022" }
+  { degree: "M.Sc. Data Science & Business Analytics", institution: "Vels Institute of Science, Technology & Advanced Studies, Chennai", year: "2024", note: "Degree attested for UAE use, with equivalency certificate." },
+  { degree: "B.Sc. Mathematics", institution: "Sri Krishna Arts & Science College, Coimbatore", year: "2022", note: "" }
 ];
 
 export const contactActions = [
