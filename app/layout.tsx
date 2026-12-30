@@ -13,10 +13,10 @@ export const metadata: Metadata = {
     template: "%s | Vishwanath Rajendran"
   },
   description:
-    "AI Engineer & IT Support Engineer based in Al Ain building Generative AI, RAG, and Agentic AI applications with Python, FastAPI, LLMs, and modern web technologies.",
+    "UAE-based AI Engineer & IT Support Engineer currently in Al Ain, open to AI Engineering opportunities across all UAE emirates. Generative AI, Agentic AI, RAG, Automation & IT Support.",
   keywords: [
     "AI Engineer UAE",
-    "AI Engineer Dubai",
+    "AI Engineer Al Ain", "AI Engineer Abu Dhabi", "AI Engineer Sharjah", "IT Support Engineer UAE", "IT Support Engineer Al Ain", "Generative AI", "Agentic AI", "RAG", "Automation", "IT Support",
     "Generative AI Engineer",
     "Agentic AI Engineer",
     "RAG Engineer",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     locale: "en_AE",
     url: siteUrl,
     title: "Vishwanath Rajendran | AI Engineer & IT Support Engineer in Al Ain, UAE",
-    description: "AI Engineer in Dubai building Generative AI, RAG, and Agentic AI applications with Python, FastAPI, and LLMs.",
+    description: "UAE-based AI Engineer & IT Support Engineer currently in Al Ain, open to AI Engineering opportunities across all UAE emirates. Generative AI, Agentic AI, RAG, Automation & IT Support.",
     siteName: "Vishwanath Rajendran",
     images: [
       {
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Vishwanath Rajendran | AI Engineer & IT Support Engineer in Al Ain, UAE",
-    description: "AI Engineer in Dubai building Generative AI, RAG, and Agentic AI applications with Python, FastAPI, and LLMs.",
+    description: "UAE-based AI Engineer & IT Support Engineer currently in Al Ain, open to AI Engineering opportunities across all UAE emirates. Generative AI, Agentic AI, RAG, Automation & IT Support.",
     creator: "@Vishwa84829045",
     images: ["/assets/Viswa_linkedin1.png"]
   },
