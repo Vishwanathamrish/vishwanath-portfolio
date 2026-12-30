@@ -12,7 +12,7 @@ function Hero() {
   return <section className="hero-section pt-28 sm:pt-32">
     <div className="container grid items-center gap-12 pb-20 lg:min-h-[calc(100vh-5rem)] lg:grid-cols-[1.25fr_.75fr] lg:pb-24">
       <div className="hero-copy">
-        <div className="location-badge"><span className="status-dot" />{profile.location} <span aria-hidden>•</span> Open to AI Engineering Opportunities</div>
+        <div className="location-badge"><span className="status-dot" />Now I&apos;m in Al Ain, open to AI Engineering opportunities all over the UAE</div>
         <p className="mt-7 text-sm font-bold uppercase tracking-[0.24em] text-primary">{profile.name}</p>
         <p className="mt-3 text-xl font-semibold text-foreground sm:text-2xl">AI Engineer <span className="text-muted-foreground">— {profile.specialization}</span></p>
         <h1 className="mt-6 max-w-4xl text-balance text-4xl font-semibold leading-[1.06] tracking-[-0.04em] sm:text-6xl xl:text-7xl">Building AI applications for real business workflows.</h1>
