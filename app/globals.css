@@ -577,3 +577,210 @@ nextjs-portal {
 nextjs-portal {
   display: none !important;
 }
+
+/* ============================================================
+   Premium corporate AI theme (light + dark)
+   Neural-grid / circuit patterns are pure CSS gradients:
+   no external images, negligible performance cost.
+   ============================================================ */
+:root {
+  --background: 210 65% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --primary: 217 91% 45%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 80% 94%;
+  --secondary-foreground: 217 70% 28%;
+  --muted: 210 65% 94%;
+  --muted-foreground: 215 28% 36%;
+  --accent: 199 89% 40%;
+  --accent-foreground: 0 0% 100%;
+  --border: 213 55% 86%;
+  --input: 213 55% 86%;
+  --ring: 199 89% 42%;
+  --ai-cyan: 189 94% 38%;
+  --ai-blue: 217 91% 50%;
+  --ai-grid: 217 91% 50% / 0.055;
+  --ai-node: 199 89% 42% / 0.22;
+  --ai-glow: 199 89% 45% / 0.22;
+  --ai-card-shadow: 217 60% 35% / 0.10;
+}
+.dark {
+  --background: 222 68% 5%;
+  --foreground: 210 65% 96%;
+  --card: 222 55% 9%;
+  --card-foreground: 210 65% 96%;
+  --primary: 199 95% 56%;
+  --primary-foreground: 222 68% 7%;
+  --secondary: 222 45% 15%;
+  --secondary-foreground: 210 65% 94%;
+  --muted: 222 45% 13%;
+  --muted-foreground: 213 32% 74%;
+  --accent: 217 95% 66%;
+  --accent-foreground: 222 68% 7%;
+  --border: 217 42% 22%;
+  --input: 217 42% 22%;
+  --ring: 189 94% 55%;
+  --ai-cyan: 189 94% 58%;
+  --ai-blue: 217 95% 66%;
+  --ai-grid: 199 95% 60% / 0.07;
+  --ai-node: 189 94% 60% / 0.35;
+  --ai-glow: 199 95% 55% / 0.35;
+  --ai-card-shadow: 222 80% 2% / 0.55;
+}
+::selection { background: hsl(var(--ai-cyan) / 0.35); }
+body {
+  background-image:
+    radial-gradient(52rem 30rem at 85% -8%, hsl(var(--ai-cyan) / 0.13), transparent 62%),
+    radial-gradient(46rem 28rem at -12% 22%, hsl(var(--ai-blue) / 0.11), transparent 60%),
+    linear-gradient(hsl(var(--ai-grid)) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--ai-grid)) 1px, transparent 1px);
+  background-size: auto, auto, 44px 44px, 44px 44px;
+}
+.hero-section { position: relative; }
+.hero-section::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    radial-gradient(circle at 12% 24%, hsl(var(--ai-node)) 0 2.5px, transparent 3.5px),
+    radial-gradient(circle at 30% 12%, hsl(var(--ai-node)) 0 2px, transparent 3px),
+    radial-gradient(circle at 72% 18%, hsl(var(--ai-node)) 0 2.5px, transparent 3.5px),
+    radial-gradient(circle at 90% 42%, hsl(var(--ai-node)) 0 2px, transparent 3px),
+    radial-gradient(circle at 58% 82%, hsl(var(--ai-node)) 0 2px, transparent 3px),
+    radial-gradient(circle at 18% 78%, hsl(var(--ai-node)) 0 2.5px, transparent 3.5px),
+    linear-gradient(115deg, transparent 46%, hsl(var(--ai-grid)) 46.2%, transparent 46.6%),
+    linear-gradient(24deg, transparent 62%, hsl(var(--ai-grid)) 62.2%, transparent 62.6%);
+  -webkit-mask-image: radial-gradient(80% 75% at 50% 42%, #000 30%, transparent 100%);
+  mask-image: radial-gradient(80% 75% at 50% 42%, #000 30%, transparent 100%);
+}
+.surface-band, .professional-band {
+  background-image:
+    radial-gradient(38rem 18rem at 88% 0%, hsl(var(--ai-cyan) / 0.10), transparent 60%),
+    linear-gradient(hsl(var(--ai-grid)) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--ai-grid)) 1px, transparent 1px);
+  background-size: auto, 40px 40px, 40px 40px;
+}
+.professional-band { border-block: 1px solid hsl(var(--border)); }
+.glass {
+  background: hsl(var(--card) / 0.78);
+  border-color: hsl(var(--ai-cyan) / 0.28);
+  box-shadow: 0 18px 45px -22px hsl(var(--ai-glow));
+}
+.nav-signature {
+  background: conic-gradient(from 140deg, hsl(var(--ai-blue)), hsl(var(--ai-cyan)), hsl(var(--ai-blue)));
+  box-shadow: 0 0 0 1px hsl(var(--ai-cyan) / 0.45), 0 8px 22px -8px hsl(var(--ai-glow));
+}
+a.bg-primary, button.bg-primary {
+  background-image: linear-gradient(120deg, hsl(var(--ai-blue)), hsl(var(--ai-cyan)));
+  box-shadow: 0 12px 28px -12px hsl(var(--ai-glow));
+}
+a.bg-primary:hover, button.bg-primary:hover { filter: brightness(1.07); }
+:focus-visible { outline: 2px solid hsl(var(--ai-cyan)); outline-offset: 2px; }
+.section-heading > p { color: hsl(var(--primary)); }
+.section-heading > p span {
+  background: linear-gradient(90deg, hsl(var(--ai-cyan)), hsl(var(--ai-blue)), transparent);
+  height: 2px;
+}
+.section-heading h2 { position: relative; padding-bottom: 0.65rem; }
+.section-heading h2::after {
+  content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 4.5rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, hsl(var(--ai-cyan)), hsl(var(--ai-blue)));
+  box-shadow: 0 0 14px hsl(var(--ai-glow));
+}
+.expertise-card, .featured-project, .more-project-card, .skill-group,
+.experience-card, .education-card, .matrix-card {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(hsl(var(--card)), hsl(var(--card))) padding-box,
+    linear-gradient(140deg, hsl(var(--ai-cyan) / 0.55), hsl(var(--border)) 42%, hsl(var(--ai-blue) / 0.45)) border-box;
+  box-shadow: 0 16px 38px -24px hsl(var(--ai-card-shadow));
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.expertise-card:hover, .featured-project:hover, .more-project-card:hover,
+.skill-group:hover, .experience-card:hover, .education-card:hover, .matrix-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 22px 44px -20px hsl(var(--ai-glow)), 0 0 0 1px hsl(var(--ai-cyan) / 0.25);
+}
+.project-card::before { background: linear-gradient(180deg, hsl(var(--ai-cyan)), hsl(var(--ai-blue))); }
+.expertise-card > span:first-child, .skill-group > div:first-child > span {
+  background-image: linear-gradient(135deg, hsl(var(--ai-blue) / 0.16), hsl(var(--ai-cyan) / 0.20));
+  color: hsl(var(--primary));
+  box-shadow: inset 0 0 0 1px hsl(var(--ai-cyan) / 0.35);
+}
+.skill-group div[class*="rounded-full"] {
+  border-color: hsl(var(--ai-cyan) / 0.30);
+  background-image: linear-gradient(120deg, hsl(var(--ai-blue) / 0.07), hsl(var(--ai-cyan) / 0.10));
+}
+.profile-frame {
+  border: 1px solid hsl(var(--ai-cyan) / 0.45);
+  box-shadow: 0 30px 70px -28px hsl(var(--ai-glow)), 0 0 0 6px hsl(var(--ai-cyan) / 0.07), 0 24px 55px -24px hsl(var(--ai-card-shadow));
+}
+.profile-frame::before {
+  border-color: hsl(var(--ai-blue) / 0.35);
+  background-image: linear-gradient(150deg, hsl(var(--ai-cyan) / 0.10), transparent 55%);
+}
+.profile-frame::after {
+  content: ""; position: absolute; inset: -4.5% -7%; z-index: 3; pointer-events: none;
+  border: 1.5px dashed hsl(var(--ai-cyan) / 0.55); border-radius: 50%;
+  transform: rotate(-9deg);
+  filter: drop-shadow(0 0 7px hsl(var(--ai-glow)));
+  animation: ai-orbit 9s ease-in-out infinite alternate;
+}
+@keyframes ai-orbit {
+  from { transform: rotate(-11deg) scale(1); opacity: 0.75; }
+  to { transform: rotate(-6deg) scale(1.015); opacity: 1; }
+}
+.ai-badge {
+  position: absolute; z-index: 4; display: inline-flex; align-items: center; gap: 0.4rem;
+  padding: 0.42rem 0.8rem; border-radius: 999px; white-space: nowrap;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+  color: hsl(var(--foreground));
+  border: 1px solid transparent;
+  background:
+    linear-gradient(hsl(var(--card) / 0.92), hsl(var(--card) / 0.92)) padding-box,
+    linear-gradient(120deg, hsl(var(--ai-cyan)), hsl(var(--ai-blue))) border-box;
+  box-shadow: 0 14px 30px -14px hsl(var(--ai-glow));
+  backdrop-filter: blur(8px);
+  animation: ai-float 5.5s ease-in-out infinite;
+}
+.ai-badge::before {
+  content: ""; width: 0.45rem; height: 0.45rem; border-radius: 999px; flex: none;
+  background: hsl(var(--ai-cyan)); box-shadow: 0 0 9px hsl(var(--ai-cyan));
+}
+.ai-badge-rag { top: 1rem; left: 0.75rem; }
+.ai-badge-agents { top: 1rem; right: 0.75rem; animation-delay: -1.4s; }
+.ai-badge-automation { top: 44%; left: 0.75rem; animation-delay: -2.6s; }
+.ai-badge-support { top: 44%; right: 0.75rem; animation-delay: -3.8s; }
+@keyframes ai-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+.ai-robot {
+  position: absolute; z-index: 4; right: 0.85rem; bottom: 5.6rem; width: 3.9rem; height: auto;
+  color: hsl(var(--primary));
+  filter: drop-shadow(0 10px 18px hsl(var(--ai-glow)));
+  animation: ai-float 6.5s ease-in-out infinite;
+}
+.recruiter-chat-launcher {
+  background-image: linear-gradient(130deg, hsl(var(--ai-blue)), hsl(var(--ai-cyan)));
+  color: #fff;
+  box-shadow: 0 18px 38px -14px hsl(var(--ai-glow)), 0 0 0 1px hsl(var(--ai-cyan) / 0.5);
+}
+.recruiter-chat-panel {
+  border: 1px solid hsl(var(--ai-cyan) / 0.40);
+  box-shadow: 0 34px 80px -30px hsl(var(--ai-glow)), 0 24px 55px -24px hsl(var(--ai-card-shadow));
+}
+.recruiter-chat-header { border-bottom: 1px solid hsl(var(--ai-cyan) / 0.25); }
+@media (max-width: 640px) {
+  .ai-badge { font-size: 0.62rem; padding: 0.34rem 0.62rem; }
+  .ai-badge-rag, .ai-badge-automation { left: 0.5rem; }
+  .ai-badge-agents, .ai-badge-support { right: 0.5rem; }
+  .ai-robot { width: 3rem; right: 0.6rem; bottom: 5.2rem; }
+  .profile-frame::after { inset: -3% -4%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ai-badge, .ai-robot, .profile-frame::after { animation: none; }
+  .expertise-card, .featured-project, .more-project-card, .skill-group,
+  .experience-card, .education-card, .matrix-card { transition: none; }
+  .expertise-card:hover, .featured-project:hover, .more-project-card:hover,
+  .skill-group:hover, .experience-card:hover, .education-card:hover,
+  .matrix-card:hover { transform: none; }
+}
