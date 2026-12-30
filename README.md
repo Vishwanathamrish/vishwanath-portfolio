@@ -1,6 +1,6 @@
 # Vishwanath Rajendran Portfolio
 
-Premium recruiter-focused portfolio for UAE, Dubai, SaaS, AI startup, enterprise, and remote hiring.
+Premium recruiter-focused portfolio of Vishwanath Rajendran, AI Engineer & IT Support Engineer, UAE-based and currently in Al Ain, open to AI Engineering opportunities across all UAE emirates, plus SaaS, AI startup, enterprise, and remote hiring.
 
 ## Stack
 
