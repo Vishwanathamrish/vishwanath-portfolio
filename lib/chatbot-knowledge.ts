@@ -282,7 +282,7 @@ export function getLocalPortfolioAnswer(message: string): ChatAnswer {
     return { answer: "Vishwanath focuses on practical AI agents that retrieve information, call tools and APIs, and coordinate multi-step workflows with appropriate human control. Career Mate is a featured Agentic AI project connecting job discovery, conversational guidance, placement workflows, and institution analytics.", actions: projectActions("Career Mate"), source: "local" };
   }
   if (/experience|background|current role|employer|digidara technologies/.test(query)) {
-    return { answer: `Vishwanath is an AI Engineer at ${experience[0].company} (${experience[0].period}). He builds and contributes to AI-powered business applications across finance, education, career technology, and HR, working across LLM integrations, Python/FastAPI services, REST APIs, databases, automation, and application interfaces.`, actions: [{ label: "View experience", href: "#experience" }, ...contactActions.slice(0, 1)], source: "local" };
+    return { answer: `Vishwanath Rajendran is an AI Engineer & IT Support Engineer based in Al Ain, UAE. Now I'm in Al Ain, open to AI Engineering opportunities all over the UAE. He currently works as an IT Support Engineer at LAVAJET (Dec 2026 — Present), integrating AI into IT operations. Previously, he was an AI Engineer at DigiDARA Technologies (May 2025 — Oct 2026), building AI-powered business applications across finance, education, career technology, and HR.`, actions: [{ label: "View experience", href: "#experience" }, ...contactActions.slice(0, 1)], source: "local" };
   }
   if (/fastapi/.test(query)) {
     const matches = projects.filter((project) => project.technologies.includes("FastAPI")).map((project) => project.title);
