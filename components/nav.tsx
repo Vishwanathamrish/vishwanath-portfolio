@@ -38,7 +38,7 @@ export function Nav() {
         <div className="hidden items-center gap-3 lg:flex">
           <span className="inline-flex items-center gap-2 rounded-md border border-primary/20 bg-primary/10 px-3 py-2 text-xs font-bold text-foreground shadow-sm">
             <MapPin className="h-3.5 w-3.5 text-primary" />
-            Dubai, UAE
+            Al Ain, UAE
           </span>
           <Button variant="secondary" size="sm" asChild>
             <Link href={profile.resume} target="_blank" rel="noopener noreferrer">
