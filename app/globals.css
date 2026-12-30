@@ -888,3 +888,5 @@ a.bg-primary:hover, button.bg-primary:hover { filter: brightness(1.07); }
 @media (max-width: 640px) {
   .nav-signature-text { font-size: 0.94rem; letter-spacing: -0.02em; }
 }
+
+.nav-signature-text { font-family: inherit; text-shadow: none; }
