@@ -788,3 +788,60 @@ a.bg-primary:hover, button.bg-primary:hover { filter: brightness(1.07); }
   .experience-entry:hover, .education-item:hover, .stat-card:hover,
   .primary-skill:hover { transform: none; }
 }
+
+/* Standing robot chatbot launcher (transparent, both themes) */
+.recruiter-chat-launcher {
+  position: relative;
+  display: block;
+  width: auto;
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 1rem;
+  background: transparent;
+  background-image: none;
+  box-shadow: none;
+  color: hsl(var(--primary));
+  cursor: pointer;
+}
+.chat-robot {
+  display: block;
+  width: 4.25rem;
+  height: auto;
+  filter: drop-shadow(0 14px 20px hsl(var(--ai-glow)));
+  animation: chat-robot-float 3.6s ease-in-out infinite;
+}
+.recruiter-chat-launcher:hover { box-shadow: none; }.recruiter-chat-launcher:hover .chat-robot,
+.recruiter-chat-launcher:focus-visible .chat-robot { filter: drop-shadow(0 16px 24px hsl(var(--ai-glow))) brightness(1.06); }
+@keyframes chat-robot-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+.chat-robot-label {
+  position: absolute;
+  right: calc(100% + 0.6rem);
+  top: 50%;
+  transform: translateY(-50%) translateX(4px);
+  white-space: nowrap;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid hsl(var(--ai-cyan) / 0.45);
+  background: hsl(var(--card) / 0.96);
+  color: hsl(var(--foreground));
+  font-size: 0.82rem;
+  font-weight: 600;
+  box-shadow: 0 14px 30px -14px hsl(var(--ai-glow));
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.recruiter-chat-launcher:hover .chat-robot-label,
+.recruiter-chat-launcher:focus-visible .chat-robot-label {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+@media (max-width: 640px) {
+  .chat-robot { width: 3.4rem; }
+  .chat-robot-label { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chat-robot { animation: none; }
+  .chat-robot-label { transition: none; }
+}
