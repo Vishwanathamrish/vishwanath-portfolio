@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "Machine Learning Engineer"
   ],
   authors: [{ name: "Vishwanath Rajendran" }],
-  creator: "Vishwanath Rajendran",
+  creator: "Vishwanath Rajendran", alternates: { canonical: siteUrl }, robots: { index: true, follow: true },
   openGraph: {
     type: "website",
     locale: "en_AE",
