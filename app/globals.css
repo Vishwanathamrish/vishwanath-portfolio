@@ -846,19 +846,12 @@ a.bg-primary:hover, button.bg-primary:hover { filter: brightness(1.07); }
   .chat-robot-label { transition: none; }
 }
 
-/* Dark theme: strong white/cyan outline so the robot separates from the dark background */
+
+/* Dark theme: clean smooth cyan glow for the robot (no harsh outline) */
 .dark .chat-robot {
-  filter:
-    brightness(1.14) contrast(1.06)
-    drop-shadow(0 0 2px rgba(255, 255, 255, 0.95))
-    drop-shadow(0 0 7px rgba(34, 211, 238, 0.9))
-    drop-shadow(0 12px 20px rgba(34, 211, 238, 0.45));
+  filter: brightness(1.08) contrast(1.03) drop-shadow(0 0 10px rgba(34, 211, 238, 0.45)) drop-shadow(0 12px 20px rgba(34, 211, 238, 0.3));
 }
 .dark .recruiter-chat-launcher:hover .chat-robot,
 .dark .recruiter-chat-launcher:focus-visible .chat-robot {
-  filter:
-    brightness(1.2) contrast(1.06)
-    drop-shadow(0 0 3px rgba(255, 255, 255, 1))
-    drop-shadow(0 0 11px rgba(34, 211, 238, 1))
-    drop-shadow(0 14px 24px rgba(34, 211, 238, 0.55));
+  filter: brightness(1.12) contrast(1.03) drop-shadow(0 0 14px rgba(34, 211, 238, 0.55)) drop-shadow(0 14px 24px rgba(34, 211, 238, 0.35));
 }
