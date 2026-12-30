@@ -855,3 +855,36 @@ a.bg-primary:hover, button.bg-primary:hover { filter: brightness(1.07); }
 .dark .recruiter-chat-launcher:focus-visible .chat-robot {
   filter: brightness(1.12) contrast(1.03) drop-shadow(0 0 14px rgba(34, 211, 238, 0.55)) drop-shadow(0 14px 24px rgba(34, 211, 238, 0.35));
 }
+
+/* Header name: clean gradient text only (no pill box/logo) */
+.nav-signature {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  width: auto;
+  height: auto;
+  min-width: 0;
+}
+.nav-signature::before, .nav-signature::after,
+.nav-signature-top, .nav-signature-bottom, .nav-signature-right { display: none; }
+.nav-signature-text {
+  background: linear-gradient(92deg, #1d4ed8 0%, #0284c7 55%, #0891b2 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-size: 1.06rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.dark .nav-signature-text {
+  background: linear-gradient(92deg, #93c5fd 0%, #38bdf8 55%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+@media (max-width: 640px) {
+  .nav-signature-text { font-size: 0.94rem; letter-spacing: -0.02em; }
+}
