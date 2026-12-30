@@ -720,17 +720,6 @@ a.bg-primary:hover, button.bg-primary:hover { filter: brightness(1.07); }
   border-color: hsl(var(--ai-blue) / 0.35);
   background-image: linear-gradient(150deg, hsl(var(--ai-cyan) / 0.10), transparent 55%);
 }
-.profile-frame::after {
-  content: ""; position: absolute; inset: -4.5% -7%; z-index: 3; pointer-events: none;
-  border: 1.5px dashed hsl(var(--ai-cyan) / 0.55); border-radius: 50%;
-  transform: rotate(-9deg);
-  filter: drop-shadow(0 0 7px hsl(var(--ai-glow)));
-  animation: ai-orbit 9s ease-in-out infinite alternate;
-}
-@keyframes ai-orbit {
-  from { transform: rotate(-11deg) scale(1); opacity: 0.75; }
-  to { transform: rotate(-6deg) scale(1.015); opacity: 1; }
-}
 .recruiter-chat-launcher {
   background-image: linear-gradient(130deg, hsl(var(--ai-blue)), hsl(var(--ai-cyan)));
   color: #fff;
@@ -741,11 +730,7 @@ a.bg-primary:hover, button.bg-primary:hover { filter: brightness(1.07); }
   box-shadow: 0 34px 80px -30px hsl(var(--ai-glow)), 0 24px 55px -24px hsl(var(--ai-card-shadow));
 }
 .recruiter-chat-header { border-bottom: 1px solid hsl(var(--ai-cyan) / 0.25); }
-@media (max-width: 640px) {
-  .profile-frame::after { inset: -3% -4%; }
-}
 @media (prefers-reduced-motion: reduce) {
-  .profile-frame::after { animation: none; }
   .expertise-card, .featured-project, .more-project-card, .skill-group,
   .experience-card, .education-card, .matrix-card { transition: none; }
   .expertise-card:hover, .featured-project:hover, .more-project-card:hover,
